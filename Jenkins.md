@@ -1,0 +1,1 @@
+* [Jenkinsfile pipelines](https://www.cloudbees.com/blog/top-10-best-practices-jenkins-pipeline-plugin)

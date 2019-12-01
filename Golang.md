@@ -1,0 +1,7 @@
+### Golang
+
+* [Go tooling](http://golang.rakyll.org/go-tool-flags/)
+
+* [Exposing go oo the internet](https://blog.gopheracademy.com/advent-2016/exposing-go-on-the-internet/)
+
+* [MITM proxy with goproxy](https://medium.com/@jeffzzq/https-proxying-through-example-2fbaceac5c3e)

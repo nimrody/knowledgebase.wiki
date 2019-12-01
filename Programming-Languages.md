@@ -1,0 +1,30 @@
+* [[Forth]]
+
+* [Implementation of J - an APL dialect](http://sblom.github.io/openj-core/ioj.htm)
+
+* [Defining a new language in Racket](http://beautifulracket.com/first-lang.html)
+
+#### Rust
+
+* [Rust mini exercises](https://github.com/carols10cents/rustlings)
+* [Rust fearless concurrency](http://blog.rust-lang.org/2015/04/10/Fearless-Concurrency.html)
+* [Writing an OS in Rust](https://os.phil-opp.com/)
+
+
+#### Symbolic execution
+
+* [Symbolic Execution](https://news.ycombinator.com/item?id=16547814)
+
+* [Symbolic execution tutorial](http://www.usrsb.in/symbolic-execution-intuition-and-implementation.html)
+
+* [Awesome symbolic execution](https://github.com/ksluckow/awesome-symbolic-execution)
+
+#### Model checking, formal methods
+
+* [Linear logic](https://homepages.inf.ed.ac.uk/wadler/papers/lineartaste/lineartaste-revised.pdf)
+
+* [TLA+](https://rix0r.nl/essays/2015/08/25/model-checking-for-the-working-man-mf/) and [Lamport Lectures](https://news.ycombinator.com/item?id=13918648)
+
+
+* [Erlang by Evan Miller](http://www.evanmiller.org/joy-of-erlang.html)
+* [The Erlang Runtime System (BEAM)](https://github.com/happi/theBeamBook/releases)

@@ -1,0 +1,1 @@
+[Haskell book](http://haskellbook.com/)

@@ -1,0 +1,1 @@
+* [ Charles Bloom's blog](http://cbloomrants.blogspot.com/)
