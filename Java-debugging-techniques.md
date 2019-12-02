@@ -9,18 +9,18 @@
 
   There's a table of type signatures on [this page:][1]
 
-    Signature	 Java Type
-    Z	 boolean
-    B	 byte
-    C	 char
-    S	 short
-    I	 int
-    J	 long
-    F	 float
-    D	 double
-    V	 void
-    L fully-qualified-class ;	 fully-qualified-class
-    [ type	 type[]
+     Signature	 Java Type
+     Z	 boolean
+     B	 byte
+     C	 char
+     S	 short
+     I	 int
+     J	 long
+     F	 float
+     D	 double
+     V	 void
+     L fully-qualified-class ;	 fully-qualified-class
+     [ type	 type[]
 
   Those last two mean that to name a class, you say, for example, `Ljava/lang/Object;`, and to name an array of (for example) `int`, you say `[I`, and an array of array of `int` is `[[I`.
 
