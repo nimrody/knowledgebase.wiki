@@ -1,6 +1,6 @@
 * Use `jstack` to dump all threads call-stack. Set thread name to show what the thread is currently doing ("processing XYZZ; entering UVW..."):
 
-    Thread.currentThread().setName(Context + TID + Params + current Time,..);
+      Thread.currentThread().setName(Context + TID + Params + current Time,..);
 
 
 * Compiled type signature
@@ -9,18 +9,18 @@
 
   There's a table of type signatures on [this page:][1]
 
-     Signature	 Java Type
-     Z	 boolean
-     B	 byte
-     C	 char
-     S	 short
-     I	 int
-     J	 long
-     F	 float
-     D	 double
-     V	 void
-     L fully-qualified-class ;	 fully-qualified-class
-     [ type	 type[]
+      Signature	 Java Type
+      Z	 boolean
+      B	 byte
+      C	 char
+      S	 short
+      I	 int
+      J	 long
+      F	 float
+      D	 double
+      V	 void
+      L fully-qualified-class ;	 fully-qualified-class
+      [ type  type[]
 
   Those last two mean that to name a class, you say, for example, `Ljava/lang/Object;`, and to name an array of (for example) `int`, you say `[I`, and an array of array of `int` is `[[I`.
 
