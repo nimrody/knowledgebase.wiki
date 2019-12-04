@@ -28,67 +28,67 @@
 
 * Remove all indices except `.kibana`:
 
-    curl 'http://localhost:9200/_cat/indices'|grep -iv kibana|cut -d' ' -f3 |xargs  -n1 -I{}  curl  -XDELETE  http://localhost:9200/{}
+      curl 'http://localhost:9200/_cat/indices'|grep -iv kibana|cut -d' ' -f3 |xargs  -n1 -I{}  curl  -XDELETE  http://localhost:9200/{}
 
-##### Starting as an upstart service:
+### Starting as an upstart service:
 
-# ElasticSearch upstart script (/etc/init/elasticsearch.conf)
+* ElasticSearch upstart script (/etc/init/elasticsearch.conf)
 
-    description     "ElasticSearch service"
+      description     "ElasticSearch service"
     
-    start on (net-device-up
-              and local-filesystems
-              and runlevel [2345])
+      start on (net-device-up
+                and local-filesystems
+                and runlevel [2345])
     
-    stop on runlevel [016]
+      stop on runlevel [016]
     
-    respawn
+      respawn
     
-    respawn limit 10 30
+      respawn limit 10 30
     
-    # NB: Upstart scripts do not respect
-    # /etc/security/limits.conf, so the open-file limits
-    # settings need to be applied here.
-    limit nofile 92000 92000
+      # NB: Upstart scripts do not respect
+      # /etc/security/limits.conf, so the open-file limits
+      # settings need to be applied here.
+      limit nofile 92000 92000
     
-    exec sudo -u elasticsearch /usr/share/elasticsearch/bin/elasticsearch  -Edefault.path.home=/usr/share/elasticsearch -Edefault.path.logs=/var/log/elasticsearch -Edefault.path.data=/var/lib/elasticsearch -Edefault.path.conf=/etc/elasticsearch
+      exec sudo -u elasticsearch /usr/share/elasticsearch/bin/elasticsearch  -Edefault.path.home=/usr/share/elasticsearch -Edefault.path.logs=/var/log/elasticsearch -Edefault.path.data=/var/lib/elasticsearch -Edefault.path.conf=/etc/elasticsearch
 
 * Delete documents and clean index
 
-    curl -X POST localhost:9200/store_2019.08.22/_delete_by_query -H "Content-Type: application/json" -d '{"query": { "match_all" : {}}}'
-    curl -XPOST localhost:9200/store_2019.08.22/_forcemerge?only_expunge_deletes=true
+      curl -X POST localhost:9200/store_2019.08.22/_delete_by_query -H "Content-Type: application/json" -d '{"query": { "match_all" : {}}}'
+      curl -XPOST localhost:9200/store_2019.08.22/_forcemerge?only_expunge_deletes=true
 
 
 * Delete old documents
 
-    curl -X POST localhost:9200/store_2019.11.11/_delete_by_query -H "Content-Type: application/json" -d ' {"query": { "range" : { "__timestamp": { "lte": 1573603200000 } } } }'
+      curl -X POST localhost:9200/store_2019.11.11/_delete_by_query -H "Content-Type: application/json" -d ' {"query": { "range" : { "__timestamp": { "lte": 1573603200000 } } } }'
 
 * List all indices
 
-    curl 'kibana.tensera.net:9200/_cat/indices?v'
+      curl 'kibana.tensera.net:9200/_cat/indices?v'
 
 * List all mappings in an index
 
-    curl "$DDD/monitor/_all/_mapping?pretty"
+      curl "$DDD/monitor/_all/_mapping?pretty"
 
 * List all aliases
 
-    curl localhost:9200/_cat/aliases
+      curl localhost:9200/_cat/aliases
 
 
 * Query specific mapping type in an index:
 
-    curl -XPOST "$DDD/monitor/FetchStatsSummaryMetric/_search?pretty"|
+      curl -XPOST "$DDD/monitor/FetchStatsSummaryMetric/_search?pretty"|
 
 
 * Search for specific field (note that Amit uses camelCase)
 
-    curl  "$DDD/monitor/FetchStatsSummaryMetric/_search?q=userId:79efb2b78720987e"
+      curl  "$DDD/monitor/FetchStatsSummaryMetric/_search?q=userId:79efb2b78720987e"
 
 * Search using a full Lucene query:
 
-    GET /monitor/FetchStatsSummaryMetric/_search
-    {
+      GET /monitor/FetchStatsSummaryMetric/_search
+      {
         "query": {
             "bool" : {
                 "must" : {
@@ -98,7 +98,7 @@
                 }
             }
         }
-    }
+      }
 
 * [Query DSL syntax](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html)
 
@@ -106,51 +106,51 @@
 
 * List all records
 
-    curl 'http://localhost:9200/foo/_search?q=*:*&size=1000'
+      curl 'http://localhost:9200/foo/_search?q=*:*&size=1000'
 
 * Check index settings (read only index)
 
-    curl localhost:9200/_settings
+      curl localhost:9200/_settings
 
 * Release all indexes from read-only mode:
 
-    curl -H 'content-type:application/json' -X PUT 'localhost:9200/*/_settings' -d '{"index" : {"blocks":{"read_only_allow_delete" : "false"}}}'
+      curl -H 'content-type:application/json' -X PUT 'localhost:9200/*/_settings' -d '{"index" : {"blocks":{"read_only_allow_delete" : "false"}}}'
 
 
 * Aggregations (see [here](http://blog.ulf-wendel.de/2016/aggregation-features-elasticsearch-vs-mysql-vs-mongodb/)) and [here - elasticsearch aggregations for analytics](https://qbox.io/blog/elasticsearch-aggregations-for-analytics)
 
-    // max over all records
-    GET /monitor/FetchStatsSummaryMetric/_search
-    {
-      "size": 0,
+      // max over all records
+      GET /monitor/FetchStatsSummaryMetric/_search
+      {
+        "size": 0,
     
-      "query": {"match_all": {}},
+        "query": {"match_all": {}},
     
-      "aggs" : {
-        "by_user" :  {
-          "max" : {"field" : "numOfGcmsReceived" }
+        "aggs" : {
+          "by_user" :  {
+            "max" : {"field" : "numOfGcmsReceived" }
           
+          }
         }
       }
-    }
 
 
-    // approximate distinct count (hyperloglog, can specify precision)
-    GET /monitor/FetchStatsSummaryMetric/_search
-    {
-      "size": 0,
+      // approximate distinct count (hyperloglog, can specify precision)
+      GET /monitor/FetchStatsSummaryMetric/_search
+      {
+        "size": 0,
+     
+        "query": {"match_all": {}},
     
-      "query": {"match_all": {}},
-    
-      "aggs" : {
-        "by_user" :  {
-          "cardinality" : {"field" : "userId" }
+        "aggs" : {
+          "by_user" :  {
+            "cardinality" : {"field" : "userId" }
           
+          }
         }
       }
-    }
 
-  Count documents per user
+    Count documents per user
 
     GET /monitor/FetchStatsSummaryMetric/_search
     {
@@ -169,12 +169,12 @@
 
 * Get last written document
 
-    curl -H 'content-type: application/json' localhost:9200/*/_search -d' { "size": 1, "sort": { "__timestamp": "desc"}, "query": { "match_all": {} } } ' |jq .
+      curl -H 'content-type: application/json' localhost:9200/*/_search -d' { "size": 1, "sort": { "__timestamp": "desc"}, "query": { "match_all": {} } } ' |jq .
 
 
 * Get last written document for the netlight pipeline
 
-    curl -H 'content-type: application/json' localhost:9200/*/_search -d' { "size": 1, "sort": { "__timestamp": "desc"}, "query": { "term": { "_appId" : { "value":"nlipfixfile" } } } }' |jq .
+      curl -H 'content-type: application/json' localhost:9200/*/_search -d' { "size": 1, "sort": { "__timestamp": "desc"}, "query": { "term": { "_appId" : { "value":"nlipfixfile" } } } }' |jq .
 
 * [[Pipeline aggregations]]
 
