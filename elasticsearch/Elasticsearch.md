@@ -1,3 +1,10 @@
+#### Performance
+
+* Check cache performance
+
+      curl 'localhost:9200/*/_stats?filter_path=indices.**.query_cache'
+      curl 'localhost:9200/*/_stats?filter_path=indices.**.request_cache'
+
 #### Setup
 
 1. Stop the event senders
