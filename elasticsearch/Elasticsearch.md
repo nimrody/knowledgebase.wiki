@@ -5,6 +5,10 @@
       curl 'localhost:9200/*/_stats?filter_path=indices.**.query_cache'
       curl 'localhost:9200/*/_stats?filter_path=indices.**.request_cache'
 
+* May want to enable [eager global ordinals generation](https://www.elastic.co/guide/en/elasticsearch/reference/master/eager-global-ordinals.html)
+  otherwise they are lazely generated when needed -- this affects the first query.
+  
+
 #### Setup
 
 1. Stop the event senders
