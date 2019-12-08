@@ -6,15 +6,19 @@
 
 * [GNU make style guide](http://clarkgrubb.com/makefile-style-guide)
 
-* [CMake tutorial](https://rix0r.nl/blog/2015/08/13/cmake-guide/)
-
-* [Basic CMake](https://codingnest.com/basic-cmake/)
-
 * [Everything you did not want to know about CMake](https://izzys.casa/2019/02/everything-you-never-wanted-to-know-about-cmake/)
 
 * [The Meson Build System](https://mesonbuild.com/)
 
 * [Google's C++ library](https://abseil.io/blog/)
+
+### Cmake
+
+* [CMake tutorial](https://rix0r.nl/blog/2015/08/13/cmake-guide/)
+
+* [Basic CMake](https://codingnest.com/basic-cmake/)
+
+* [Learn CMake scripting in 15 minutes](https://preshing.com/20170522/learn-cmakes-scripting-language-in-15-minutes/)
 
 ### Source code analysis tools
 
