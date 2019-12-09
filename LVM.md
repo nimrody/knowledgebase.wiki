@@ -1,3 +1,23 @@
+## Increasing the size of a live Linux root partition
+
+1. Power down the machine, increase the disk size allocated by the hypervisor (VMWare/Virtualbox/etc.)
+2. Boot the machine. `fdisk -l` should show the new total size (but partitions are still using the old smaller size)
+3. Run `parted`. Resize the extended partition, then the logical partition that is within:
+
+       print
+       resizepart 2 -1  # 2 is the extended partition (-1 means as big as you can)
+       resizepart 5 -1  # 5 is the logical partition within the extended partition
+
+   Ignore the message about updating `fstab` unless you have created a new partition (we haven't)
+
+4. Resize LVM's physical partition: `pvresize /dev/sda5` (use `pvdisplay` to show the physical volumes)
+
+5. Resize the logical partition: `lvresize /dev/nir-lnx-11-vg/root /dev/sda5` (use `lvdisplay` to show the logical volumes)
+
+6. Finally, resize the filesystem: `resize2fs /dev/mapper/nir--lnx--11--vg-root`
+
+## Useful LVM commands
+
 * `pvdisplay -m` 
 
 * `vgdisplay -v` ( `vgs -o +devices,lv_path`)
