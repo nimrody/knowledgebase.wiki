@@ -86,6 +86,8 @@ and [here](https://medium.freecodecamp.org/you-might-not-need-react-router-38673
 
 ### D3
 
+* [How to learn d3](https://wattenberger.com/blog/d3)
+
 * [d3 api](https://github.com/d3/d3/blob/master/API.md)
 
 * [Why d3](https://medium.com/@mbostock/why-you-should-use-d3-ae63c276e958)
