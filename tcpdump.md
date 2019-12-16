@@ -1,0 +1,1 @@
+* Beware: linux sometimes modifies the packets due to tcp segments offload. See [drawbacks of local packet capture](https://blog.packet-foo.com/2014/05/the-drawbacks-of-local-packet-captures/).
