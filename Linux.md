@@ -6,6 +6,8 @@
 
 * [statically linked curl](https://github.com/dtschan/curl-static/releases)
 
+* [statically linked kafkacat](https://github.com/jjlin/kafkacat/releases)
+
 ### Internals
 
 * [iptables tutorial](http://homes.di.unimi.it/sisop/qemu/iptables-tutorial.pdf) -- very long
