@@ -191,6 +191,12 @@
 
       curl -H 'content-type: application/json' localhost:9200/*/_search -d' { "size": 1, "sort": { "__timestamp": "desc"}, "query": { "term": { "_appId" : { "value":"nlipfixfile" } } } }' |jq .
 
+* Turn on the slow log and set the threshold
+
+      curl -X PUT -H 'content-type: application/json' localhost:9200/_settings -d ' {"index.search.slowlog.threshold.query.info": "1ms"} '
+
+
+
 * [[Pipeline aggregations]]
 
 
