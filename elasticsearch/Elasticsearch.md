@@ -195,7 +195,14 @@
 
       curl -X PUT -H 'content-type: application/json' localhost:9200/_settings -d ' {"index.search.slowlog.threshold.query.info": "1ms"} '
 
+* Disable auto index creation
 
+      curl -X PUT "localhost:9200/_cluster/settings?pretty" -H 'Content-Type: application/json' -d'
+      {
+       "persistent": {
+           "action.auto_create_index": "false"
+       }
+      }'
 
 * [[Pipeline aggregations]]
 
