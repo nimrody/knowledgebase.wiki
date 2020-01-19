@@ -1,3 +1,5 @@
+* [Implementing two-phase-commit (2PC) on Elasticsearch](https://alexmarquardt.com/2019/12/05/emulating-transactional-functionality-in-elasticsearch-with-two-phase-commits/)
+
 * [R-tree for spatial index](http://postgis.org/support/rtree.pdf)
 
 * [MSSQL spatial index](https://docs.microsoft.com/en-us/sql/relational-databases/spatial/spatial-indexes-overview?view=sql-server-2017)
