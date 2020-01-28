@@ -5,3 +5,5 @@
 * [Exposing go oo the internet](https://blog.gopheracademy.com/advent-2016/exposing-go-on-the-internet/)
 
 * [MITM proxy with goproxy](https://medium.com/@jeffzzq/https-proxying-through-example-2fbaceac5c3e)
+
+* [Disassembling go](https://github.com/GettEngineering/go-talks/blob/master/2018/05/go-gett/disassembling-go/DisassemblingGo.pdf)
