@@ -35,7 +35,7 @@
 
 * [esbulk - fast bulk loading](https://github.com/miku/esbulk)
 
-* [estab - fast export to CSV](https://github.com/miku/estab)
+* [estab - fast export to CSV](https://github.com/miku/estab) or just this [small elasticsearch2csv script](https://github.com/maozza/helpers-scripts/blob/master/elasticsearch2csv.py)
 
 
 #### Scripts
