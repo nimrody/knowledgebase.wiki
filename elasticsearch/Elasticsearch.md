@@ -247,6 +247,9 @@
 
 * [Search guard authentication](https://github.com/floragunncom/search-guard)
 
+### Internals
+
+* [Elasticsearch from bottom up](https://www.elastic.co/blog/found-elasticsearch-from-the-bottom-up)
 
 ### Lucene
 
