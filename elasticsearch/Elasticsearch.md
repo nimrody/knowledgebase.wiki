@@ -31,6 +31,13 @@
 * [Rollups](https://jolicode.com/blog/using-rollup-to-merge-old-logs-with-elasticsearch-6-3) and [documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/rollup-getting-started.html)
 * [Ebay optimization advice](https://www.ebayinc.com/stories/blogs/tech/elasticsearch-performance-tuning-practice-at-ebay/)
 
+#### Tools
+
+* [esbulk - fast bulk loading](https://github.com/miku/esbulk)
+
+* [estab - fast export to CSV](https://github.com/miku/estab)
+
+
 #### Scripts
 * [Introduction to Elasticsearch scripting](https://qbox.io/blog/introduction-to-elasticsearch-scripting)
 
