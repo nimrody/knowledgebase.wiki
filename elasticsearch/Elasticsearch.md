@@ -1,3 +1,5 @@
+* [Curated list of resources](https://github.com/miku/awesome-elasticsearch)
+
 #### Development / internals
 
 * [Running in debugging mode under IntelliJ IDEA](https://www.elastic.co/blog/how-to-debug-elasticsearch-source-code-in-intellij-idea)
