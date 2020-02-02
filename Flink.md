@@ -1,0 +1,1 @@
+* [Optimize Flink applications](https://brewing.codes/2017/10/17/flink-optimize/)
