@@ -4,6 +4,8 @@
 
 * [Modern x86 Assembly Language Programming - book](https://www.amazon.com/Modern-X86-Assembly-Language-Programming/dp/1484240626/ref=sr_1_1?keywords=modern+x86&qid=1581228086&s=books&sr=1-1)
 
+* [Optimizations links](https://agner.org/optimize/)
+
 
 ### ARM architecture 
 
