@@ -1,4 +1,5 @@
 ### Statically linked tools
+* [statically linked tools](https://github.com/andrew-d/static-binaries)
 
 * [statically linked binaries (tcpdump, etc.)](https://github.com/yunchih/static-binaries)
 
