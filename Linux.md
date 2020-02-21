@@ -1,5 +1,5 @@
 ### Statically linked tools
-* [statically linked tools](https://github.com/andrew-d/static-binaries)
+* Ubuntu includes `busybox-static` which can be copied from `/bin/ls`. Running `busybox sh` gives a shell.
 
 * [statically linked binaries (tcpdump, etc.)](https://github.com/yunchih/static-binaries)
 
