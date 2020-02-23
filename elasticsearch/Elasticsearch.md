@@ -1,5 +1,9 @@
 * [Curated list of resources](https://github.com/miku/awesome-elasticsearch)
 
+#### Running in production
+
+* [Circuit breakers](https://www.elastic.co/guide/en/elasticsearch/reference/current/circuit-breaker.html) and [here](https://hackernoon.com/how-we-stopped-memory-intensive-queries-from-crashing-amazon-elasticsearch-2b6303a4c6bd)
+
 #### Development / internals
 
 * [Running in debugging mode under IntelliJ IDEA](https://www.elastic.co/blog/how-to-debug-elasticsearch-source-code-in-intellij-idea)
