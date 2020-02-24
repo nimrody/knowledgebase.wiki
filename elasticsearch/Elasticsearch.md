@@ -208,6 +208,10 @@
 
       curl -X PUT -H 'content-type: application/json' localhost:9200/_settings -d ' {"index.search.slowlog.threshold.query.info": "1ms"} '
 
+* Set max number of buckets
+
+        curl -X PUT -H 'content-type: application/json' localhost:9200/_cluster/settings -d ' {"transient" :{"search.max_buckets": "10000"}} '
+
 * Disable auto index creation
 
       curl -X PUT "localhost:9200/_cluster/settings?pretty" -H 'Content-Type: application/json' -d'
