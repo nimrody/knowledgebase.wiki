@@ -1,3 +1,5 @@
+* [Creating command line apps with picocli and graalVM](https://www.infoq.com/articles/java-native-cli-graalvm-picocli/)
+
 ### Spring framework
 
 * [QueryDSL](http://www.querydsl.com/)
