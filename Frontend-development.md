@@ -1,4 +1,7 @@
+* [How to make your frontend project look better](https://www.freecodecamp.org/news/how-to-make-your-front-end-projects/)
+
 ### Charts
+
 
 * [Chart.js](https://www.stanleyulili.com/javascript/beginner-guide-to-chartjs/) 
 * [Apex charts](https://github.com/apexcharts/apexcharts.js)
