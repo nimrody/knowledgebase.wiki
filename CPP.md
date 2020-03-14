@@ -20,6 +20,8 @@
 
 * [Learn CMake scripting in 15 minutes](https://preshing.com/20170522/learn-cmakes-scripting-language-in-15-minutes/)
 
+* [Modern CMake](https://cliutils.gitlab.io/modern-cmake/)
+
 ### Source code analysis tools
 
 * [Neovim gdb](https://github.com/sakhnik/nvim-gdb)
