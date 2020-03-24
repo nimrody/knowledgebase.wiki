@@ -33,3 +33,27 @@
 ### Rebase
 
 * git-svn rebase `git checkout --our` gets the svn version, `git checkout --theirs` gets our local changes
+
+### Managing multiple identities (work, personal, etc.):
+
+* See discussion [here](https://news.ycombinator.com/item?id=22672491):
+
+  Recommended approach: Use `includeIf`. In the local `~/.gitconfig`
+
+      [user]
+          name = Me Myself
+          email = personal@example.com
+          signingkey = D34DB44F
+
+      [includeIf "gitdir:~/src/github.com/work_org/"]
+          path = ~/.gitconfig_work
+
+  Then in `~/.gitconfig_work`:
+
+      [user]
+          name = Me Myself
+          email = work@example.com
+          signingkey = D34DC0D4
+    
+      [core]
+          sshCommand = ssh -i ~/.ssh/work_ed25519
