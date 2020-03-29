@@ -17,6 +17,8 @@
 
 * [Linux kernel insides](https://github.com/0xAX/linux-insides) or [here](https://0xax.gitbooks.io/linux-insides/content/index.html)
 
+* [Linux Kernel Teaching](https://linux-kernel-labs.github.io/refs/heads/master/index.html)
+
 * [futex](https://eli.thegreenplace.net/2018/basics-of-futexes/)
 
 * [The EFI boot process](http://jdebp.eu./FGA/efi-boot-process.html)
