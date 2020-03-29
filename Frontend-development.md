@@ -2,7 +2,7 @@
 
 ### Charts
 
-
+* [observeablehq's d3 tutorial](https://observablehq.com/@d3/learn-d3)
 * [Chart.js](https://www.stanleyulili.com/javascript/beginner-guide-to-chartjs/) 
 * [Apex charts](https://github.com/apexcharts/apexcharts.js)
 * [Uber's deck.gl for map based visualizations](https://deck.gl/#/)
