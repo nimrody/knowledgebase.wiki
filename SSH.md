@@ -61,3 +61,5 @@
 
 
 * [SSH information](http://dotfiles.tnetconsulting.net/articles/2015/0506/empowering-openssh.html)
+
+* [Setting up a certificate authority](https://gravitational.com/blog/how-to-ssh-properly/)
