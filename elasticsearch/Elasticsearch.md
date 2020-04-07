@@ -202,7 +202,7 @@
 
 * Get last written document for the netlight pipeline
 
-      curl -H 'content-type: application/json' localhost:9200/*/_search -d' { "size": 1, "sort": { "__timestamp": "desc"}, "query": { "term": { "_appId" : { "value":"nlipfixfile" } } } }' |jq .
+      curl -H 'content-type: application/json' localhost:9200/*/_search -d' { "size": 1, "sort": { "__timestamp": "desc"}, "query": { "term": { "_appId" : { "value":"avc_flows" } } } }' |jq .
 
 * Turn on the slow log and set the threshold
 
