@@ -7,9 +7,15 @@
 
 * [Implementation of J - an APL dialect](http://sblom.github.io/openj-core/ioj.htm)
 
-* [K programming language](http://www.math.bas.bg/bantchev/place/k.html) and [here](https://news.ycombinator.com/item?id=22561121)
+* [K programming language](http://www.math.bas.bg/bantchev/place/k.html) and [here](https://news.ycombinator.com/item?id=22561121) and [The K language](https://news.ycombinator.com/item?id=11561573)
 
 * [Elections in K](https://news.ycombinator.com/item?id=22715268)
+
+* [Kona - a K implementation](https://github.com/kevinlawler/kona/wiki/Tutorial)
+
+* [APL a day](https://www.sacrideo.us/tag/apl-a-day/)
+
+
 
 
 #### Rust
