@@ -7,7 +7,9 @@
 
 * [Implementation of J - an APL dialect](http://sblom.github.io/openj-core/ioj.htm)
 
-* [K programming language]()
+* [K programming language](http://www.math.bas.bg/bantchev/place/k.html) and [here](https://news.ycombinator.com/item?id=22561121)
+
+* [Elections in K](https://news.ycombinator.com/item?id=22715268)
 
 
 #### Rust
