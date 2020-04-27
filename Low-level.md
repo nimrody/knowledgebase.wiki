@@ -6,6 +6,8 @@
 
 * [Optimizations links](https://agner.org/optimize/)
 
+* [x86-64 assembly](https://gpfault.net/posts/asm-tut-0.txt.html)
+
 
 ### ARM architecture 
 
