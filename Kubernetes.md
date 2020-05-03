@@ -4,6 +4,8 @@
 
 ### Kubernetes networking
 
+* [Domesticating kubernetes](https://blog.quickbird.uk/domesticating-kubernetes-d49c178ebc41)
+
 * [The kubernetes networking model](https://sookocheff.com/post/kubernetes/understanding-kubernetes-networking-model/)
 
 * [Networking](https://kubernetes.io/blog/2019/03/29/kube-proxy-subtleties-debugging-an-intermittent-connection-reset/) and [alibaba tips](https://www.alibabacloud.com/blog/how-to-inspect-kubernetes-networking_594236) and example of load balanced service and iptables rules [here](https://prefetch.net/blog/2018/02/09/understanding-the-network-plumbing-that-makes-kubernetes-pods-and-services-work/).
