@@ -1,3 +1,10 @@
+### SQL Editors
+
+* [Beekeeper Studio](https://www.beekeeperstudio.io/)
+
+* [Sequeljoe] (http://sequeljoe.ohwg.net/)
+
+
 ### General techniques
 
 * Join two tables based on closest time
