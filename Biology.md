@@ -1,3 +1,5 @@
+* [Learn genetics](https://learn.genetics.utah.edu/)
+
 * [Bioinformatics course](https://github.com/ossu/bioinformatics)
 
 * [DNA](https://ds9a.nl/amazing-dna/) and [HN thread](https://news.ycombinator.com/item?id=16233644)
