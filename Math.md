@@ -8,3 +8,6 @@
 
 * [Basic Category Theory](https://arxiv.org/abs/1612.09375v1) -- assumes abstract math.
 
+* [Soviet Math books](https://news.ycombinator.com/item?id=22941144) and [Mir Titles](https://mirtitles.org/)
+
+* [Art of problem solving](https://artofproblemsolving.com/)
