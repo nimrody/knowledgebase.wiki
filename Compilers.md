@@ -35,3 +35,4 @@
 
 * [Wirth compiler construction](http://www.ethoberon.ethz.ch/WirthPubl/CBEAll.pdf)
 
+* [Mapping high level constructs to LLVM IR](https://mapping-high-level-constructs-to-llvm-ir.readthedocs.io/en/latest/README.html)
