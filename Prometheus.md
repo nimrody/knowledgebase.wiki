@@ -1,3 +1,5 @@
+* [Anomaly detection in Gitlab](https://about.gitlab.com/blog/2019/07/23/anomaly-detection-using-prometheus/)
+
 * [Prometheus](https://prometheus.io/)
 
 * [PromQL cheatsheet](https://files.timber.io/pdfs/PromQL+Cheatsheet.pdf)
