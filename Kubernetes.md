@@ -1,5 +1,7 @@
 * [k3s - minimal kubernetes distribution](https://github.com/rancher/k3s/blob/master/README.md)
 
+  * [k3sup - a tool to set it up](https://github.com/alexellis/k3sup)
+
 * [Kubernetes 101](https://www.stavros.io/posts/kubernetes-101/)
 
 ### Kubernetes networking
