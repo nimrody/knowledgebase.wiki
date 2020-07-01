@@ -11,6 +11,8 @@
 
 ### Internals
 
+* [Dynamic linking implementation](https://blog.stephenmarz.com/2020/06/22/dynamic-linking/)
+
 * [iptables tutorial](http://homes.di.unimi.it/sisop/qemu/iptables-tutorial.pdf) -- very long
 
 * [Darch development environments based on docker images](https://godarch.com/)
