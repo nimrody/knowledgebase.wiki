@@ -24,6 +24,6 @@
 
 *  VisualVM from powershell
 
-     .\bin\visualvm.exe  --jdkhome 'C:\Program Files\Zulu\zulu-8'
+      .\bin\visualvm.exe  --jdkhome 'C:\Program Files\Zulu\zulu-8'
 
 
