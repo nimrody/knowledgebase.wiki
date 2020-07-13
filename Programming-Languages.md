@@ -23,7 +23,7 @@
 * [Rust mini exercises](https://github.com/carols10cents/rustlings)
 * [Rust fearless concurrency](http://blog.rust-lang.org/2015/04/10/Fearless-Concurrency.html)
 * [Writing an OS in Rust](https://os.phil-opp.com/)
-
+* [A tour of Rust](https://tourofrust.com/)
 
 #### Symbolic execution
 
