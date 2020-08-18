@@ -41,6 +41,9 @@
 
 * [Leetcode](https://leetcode.com/problemset/all/?search=facebook)
 
+  * [Fucking-algorithm](https://github.com/labuladong/fucking-algorithm/tree/english)
+  * [LeetFree](https://leetfree.com/)
+
 * [interviewbit - system design](https://www.interviewbit.com/courses/system-design/)
 
 * [hired in tech - system interview](https://www.hiredintech.com/classrooms/system-design/lesson/67)
