@@ -1,3 +1,5 @@
+* [Java testing best practices](https://phauer.com/2019/modern-best-practices-testing-java/)
+
 * [Creating command line apps with picocli and graalVM](https://www.infoq.com/articles/java-native-cli-graalvm-picocli/)
 
 ### Spring framework
