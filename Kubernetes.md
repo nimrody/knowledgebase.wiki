@@ -1,3 +1,5 @@
+* [yaml generator](https://k8syaml.com/)
+
 * [Kubernetes imperative vs declarative](https://medium.com/payscale-tech/imperative-vs-declarative-a-kubernetes-tutorial-4be66c5d8914)
 
 * [k3s - minimal kubernetes distribution](https://github.com/rancher/k3s/blob/master/README.md)
