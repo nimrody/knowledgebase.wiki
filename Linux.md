@@ -9,6 +9,7 @@
 
 * [statically linked kafkacat](https://github.com/jjlin/kafkacat/releases)
 
+* [statically linked python27, nmap, ncat](https://github.com/andrew-d/static-binaries/tree/master/binaries/linux/x86_64)
 ### Internals
 
 * [Dynamic linking implementation](https://blog.stephenmarz.com/2020/06/22/dynamic-linking/)
