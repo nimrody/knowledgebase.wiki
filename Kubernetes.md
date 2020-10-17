@@ -10,6 +10,8 @@
 
 ### Kubernetes networking
 
+* [How Calico works](https://www.tigera.io/blog/kubernetes-networking-with-calico/)
+
 * [Domesticating kubernetes](https://blog.quickbird.uk/domesticating-kubernetes-d49c178ebc41)
 
 * [The kubernetes networking model](https://sookocheff.com/post/kubernetes/understanding-kubernetes-networking-model/)
