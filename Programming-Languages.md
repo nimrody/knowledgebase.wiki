@@ -19,7 +19,7 @@
 
 
 #### Rust
-
+* [half hour to learn rust](https://fasterthanli.me/articles/a-half-hour-to-learn-rust)
 * [Rust mini exercises](https://github.com/carols10cents/rustlings)
 * [Rust fearless concurrency](http://blog.rust-lang.org/2015/04/10/Fearless-Concurrency.html)
 * [Writing an OS in Rust](https://os.phil-opp.com/)
