@@ -14,6 +14,8 @@
 
 ### Systems
 
+* [System design interview](https://www.youtube.com/channel/UC9vLsnF6QPYuH51njmIooCQ)
+
 * [Distributed systems questions](https://www.hackingnote.com/en/interview/system-design-interview-questions/)
 
 * [System interview tips](http://massivetechinterview.blogspot.com/2015/07/3-how-should-i-prepare-system-design.html)
