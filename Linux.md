@@ -1,7 +1,7 @@
 ### Statically linked tools
 * Ubuntu includes `busybox-static` which can be copied from `/bin/ls`. Running `busybox sh` gives a shell.
 
-* [statically linked binaries (tcpdump, etc.)](https://github.com/yunchih/static-binaries)
+* [statically linked binaries (tcpdump, etc.) - yunchin](https://github.com/yunchih/static-binaries) and [here - andrew-d](https://github.com/andrew-d/static-binaries/tree/master/binaries/linux/x86_64)
 
 * [statically linked vim](https://github.com/dtschan/vim-static/releases)
 
