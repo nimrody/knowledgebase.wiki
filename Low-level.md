@@ -11,6 +11,7 @@
 
 ### ARM architecture 
 
+* [How to Read ARM64 Assembly Language](https://wolchok.org/posts/how-to-read-arm64-assembly-language/)
 
 * [ARM Assembly Resources](http://asm.thi.ng/)
 
