@@ -10,3 +10,14 @@
 * [CindyJS](https://cindyjs.org/gallery/main/)
 
 * [Generative Artistry](https://generativeartistry.com/tutorials/)
+
+### IDEs for creating games
+
+* [Scirra](https://www.scirra.com/)
+
+* [Construct 3](https://www.construct.net/en?utm_source=scirra&utm_medium=homepage&utm_campaign=homepage&utm_content=toplogo)
+
+* [Kaboom.js](https://kaboomjs.com/) and [kaboom for repl.it](https://replit.com/kaboom)
+
+* [clickteam](https://www.clickteam.com/)
+
