@@ -14,6 +14,12 @@
 
 * [Raft explained](https://container-solutions.com/raft-explained-part-23-overview-core-protocol/)
 
+* [Martin Kleppmann lectures](https://www.youtube.com/playlist?list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB)
+
+* [Distributed systems interview questions](https://www.hackingnote.com/en/interview/system-design-interview-questions)
+
+
+
 * [Resources](http://dancres.github.io/Pages/)
 
 * [Microsoft course on designing distributed systems](https://azure.microsoft.com/en-us/resources/designing-distributed-systems/en-us/)
