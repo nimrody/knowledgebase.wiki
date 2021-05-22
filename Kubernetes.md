@@ -10,6 +10,8 @@
 
 ### Kubernetes networking
 
+* [CNI plugin interface](https://cotigao.medium.com/container-networking-interface-aka-cni-bdfe23f865cf)
+
 * [How Calico works](https://www.tigera.io/blog/kubernetes-networking-with-calico/)
 
 * [Domesticating kubernetes](https://blog.quickbird.uk/domesticating-kubernetes-d49c178ebc41)
