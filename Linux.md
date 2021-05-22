@@ -140,3 +140,7 @@ and [here](http://skarnet.org/software/s6/why.html)
 * [[BPF]]
 
 * [Stefan Hajnoczi  - Kernel development using QEMU](https://vmsplice.net/~stefan/stefanha-kernel-recipes-2015.pdf)
+
+### Applications
+
+* [flameshot - screenshot capture and edit](https://github.com/flameshot-org/flameshot/)
