@@ -6,5 +6,5 @@
 
 * [Two.js](https://two.js.org/)
 
-* [PixiJS](https://www.pixijs.com/gallery
+* [PixiJS](https://www.pixijs.com/gallery)
 
