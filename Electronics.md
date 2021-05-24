@@ -1,0 +1,1 @@
+* [Teardown of a PC power supply](https://www.righto.com/2021/05/teardown-of-pc-power-supply.html)
