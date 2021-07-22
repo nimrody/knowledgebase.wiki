@@ -1,3 +1,5 @@
+* [TPM introduction](https://lenovopress.com/lp0599.pdf)
+
 ### Web
 
 * [XSS - Cross site Scripting](https://www.websiteplanet.com/blog/report-popular-hosting-hacked/)
