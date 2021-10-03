@@ -31,8 +31,9 @@
 
 * Histogram of heap
 
-    jmap -histo:live <pid>
+       jmap -histo:live <pid>
 
+  Or remove the `:live` suffix to get all objects and avoid running a full GC
 
 * Heap dump:
 
