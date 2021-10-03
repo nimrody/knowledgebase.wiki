@@ -31,18 +31,21 @@
 
 * Histogram of heap
 
-       jmap -histo:live <pid>
+      jmap -histo:live <pid>
 
   Or remove the `:live` suffix to get all objects and avoid running a full GC
 
 * Heap dump:
 
-    jmap -dump:live,format=b,file=/tmp/dump.hprof <pid>
+      jmap -dump:live,format=b,file=/tmp/dump.hprof <pid>
+
+  (again, remove `:live` suffix to avoid full GC and get all objects)
 
   OR 
 
-    jcmd 1  GC.heap_dump filename=dump.hprof
+      jcmd 1  GC.heap_dump filename=dump.hprof
 
+  (add `-all` to get all objects and avoid a full GC)
 
 * Exploring heap dump with `jhat`
 
