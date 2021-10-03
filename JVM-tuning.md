@@ -74,17 +74,17 @@
 
 * [Monitoring garbage collection using jstat](http://www.cubrid.org/blog/dev-platform/how-to-monitor-java-garbage-collection/)
 
-    jstat –gc <vmid> 1000
+      jstat –gc <vmid> 1000
 
 * Asking the JVM to print GC stats:
 
-    -verbose:gc
+      -verbose:gc
 
 
 * Dump heap on OOM error
 
-    -XX:+HeapDumpOnOutOfMemoryError
-    -XX:HeapDumpPath=/path/
+      -XX:+HeapDumpOnOutOfMemoryError
+      -XX:HeapDumpPath=/path/
 
 * Print all JVM flags and their values `java -XX:+PrintFlagsFinal`. Note the the following options
 
@@ -100,8 +100,9 @@
 
 * Use `jcmd <pid-or-main-class-name> help` to get the list of available commands 
 
-    jcmd ReportsWriterMain Thread.print      # print all active threads
-    jcmd ReportsWriterMain GC.heap_dump xx   # dump heap to file xx in the directory where the jvm was started
+      jcmd ReportsWriterMain Thread.print      # print all active threads
+
+      jcmd ReportsWriterMain GC.heap_dump xx   # dump heap to file xx in the directory where the jvm was started
 
 
 ### `jhat`
