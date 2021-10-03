@@ -134,3 +134,7 @@ http://www.javamem.com/post.cfm/15-useful-performance-tools-for-java-environment
 - [jprof](http://jiprof.sourceforge.net/)
 
 - [Running JVM under docker](https://mesosphere.com/blog/java-container/)
+
+## Notes
+
+* To use `jmap` or `jcmd` run it with the user that started the JVM. I.e., `sudo -u <jvm-user> jmap ...`
