@@ -2,6 +2,10 @@
 
 1. Power down the machine, increase the disk size allocated by the hypervisor (VMWare/Virtualbox/etc.)
 2. Boot the machine. `fdisk -l` should show the new total size (but partitions are still using the old smaller size)
+
+Note: No need to power down the machine. Resize and run `echo 1 > /sys/class/scsi_disk/2\:0\:0\:0/device/rescan`
+(`lsblk` should show `/dev/sda` as having more disk space)
+
 3. Run `parted`. Resize the extended partition, then the logical partition that is within:
 
        print
