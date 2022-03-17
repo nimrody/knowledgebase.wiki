@@ -2,7 +2,7 @@
 
 * Git diff show only modified files - not new files `git diff --diff-filter=M`
 
-
+* [Alibaba - detailed explanation of underlying data structures and principles of git](https://www.alibabacloud.com/blog/a-detailed-explanation-of-the-underlying-data-structures-and-principles-of-git_597391)
 
 * Setup remote branch
 
