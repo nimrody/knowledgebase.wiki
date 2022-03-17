@@ -2,6 +2,8 @@
 
 * [Docker flow - support tools for docker](https://www.dockerflow.com/)
 
+* [Build containers the hard way](https://containers.gitbook.io/build-containers-the-hard-way/)
+
 ### Commands
 
 
