@@ -1,5 +1,7 @@
 ### Golang
 
+* [Go modules](https://verdverm.com/go-mods/)
+
 * [Go tooling](http://golang.rakyll.org/go-tool-flags/)
 
 * [Exposing go oo the internet](https://blog.gopheracademy.com/advent-2016/exposing-go-on-the-internet/)
