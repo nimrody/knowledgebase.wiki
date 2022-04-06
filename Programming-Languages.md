@@ -3,6 +3,8 @@
 
 * [[Forth]]
 
+* [[LISP]]
+
 #### APL, K, J
 
 * [Implementation of J - an APL dialect](http://sblom.github.io/openj-core/ioj.htm)
