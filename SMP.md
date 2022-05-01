@@ -1,5 +1,11 @@
 ### Symmetric Multiprocessing
 
+* [Memory barriers and JVM concurrency](https://www.infoq.com/articles/memory_barriers_jvm_concurrency/)
+* [LFENCE on x86](https://stackoverflow.com/questions/20316124/does-it-make-any-sense-to-use-the-lfence-instruction-on-x86-x86-64-processors)
+* [Concurrency primitives in intel 64 assembly](http://davidad.github.io/blog/2014/03/23/concurrency-primitives-in-intel-64-assembly/)
+
+
+
 * [The C++ memory model](https://davmac.wordpress.com/2018/01/28/understanding-the-c-c-memory-model/)
 
 * [When are memory barriers necessary for x86](https://bartoszmilewski.com/2008/11/05/who-ordered-memory-fences-on-an-x86/)
