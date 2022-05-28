@@ -7,6 +7,7 @@
 * [[LISP]]
 
 #### APL, K, J
+* [Thinking in array language](https://github.com/razetime/ngn-k-tutorial/blob/main/c-thinking-in-k.md)
 
 * [Implementation of J - an APL dialect](http://sblom.github.io/openj-core/ioj.htm)
 
