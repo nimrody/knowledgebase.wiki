@@ -1,3 +1,11 @@
+### Compliance / Processes
+
+* [Starting up security](https://scrty.io/) - risk managemnet
+* [SOC2 starting seven](https://latacora.micro.blog/2020/03/12/the-soc-starting.html)
+
+
+### Hardware
+
 * [TPM introduction](https://lenovopress.com/lp0599.pdf)
 
 ### Web
