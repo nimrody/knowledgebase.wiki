@@ -1,5 +1,11 @@
 * [How to make your frontend project look better](https://www.freecodecamp.org/news/how-to-make-your-front-end-projects/)
 
+### Classless CSS
+
+Require only bare HTML elements with no classes.
+
+* [Sakura theme](https://www.cssbed.com/sakura/)
+
 ### Charts
 
 * [observeablehq's d3 tutorial](https://observablehq.com/@d3/learn-d3)
