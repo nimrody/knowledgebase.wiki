@@ -1,10 +1,10 @@
 * [How to make your frontend project look better](https://www.freecodecamp.org/news/how-to-make-your-front-end-projects/)
 
-### Classless CSS
+### CSS stylesheets
 
-Require only bare HTML elements with no classes.
-
-* [Sakura theme](https://www.cssbed.com/sakura/)
+* [Sakura theme](https://www.cssbed.com/sakura/) - Require only bare HTML elements with no classes.
+* Tailwind
+* [Simple Bascss](https://basscss.com/)
 
 ### Charts
 
