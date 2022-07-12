@@ -1,5 +1,6 @@
 ### DND (D&D, AD&D)
 
+* [7-things-dungeons-dragons-taught-me-about-storytelling](https://litreactor.com/columns/7-things-dungeons-dragons-taught-me-about-storytelling)
 
 #### Campaigns
 
