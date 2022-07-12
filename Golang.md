@@ -1,5 +1,7 @@
 ### Golang
 
+* [Uber data races in Go](https://eng.uber.com/data-race-patterns-in-go/)
+
 * [Go modules](https://verdverm.com/go-mods/)
 
 * [Go tooling](http://golang.rakyll.org/go-tool-flags/)
