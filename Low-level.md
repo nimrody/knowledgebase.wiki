@@ -4,6 +4,8 @@
 
 * [Modern x86 Assembly Language Programming - book](https://www.amazon.com/Modern-X86-Assembly-Language-Programming/dp/1484240626/ref=sr_1_1?keywords=modern+x86&qid=1581228086&s=books&sr=1-1)
 
+* [x86-64 cheat sheet](https://cs.brown.edu/courses/cs033/docs/guides/x64_cheatsheet.pdf)
+
 * [Optimizations links](https://agner.org/optimize/)
 
 * [x86-64 assembly](https://gpfault.net/posts/asm-tut-0.txt.html)
