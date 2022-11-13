@@ -11,6 +11,8 @@
 * [x86-64 assembly](https://gpfault.net/posts/asm-tut-0.txt.html)
 
 
+* [AT&T vs Intel syntax](https://www.cs.mcgill.ca/~cs573/winter2001/AttLinux_syntax.htm)
+
 ### ARM architecture 
 
 * [How to Read ARM64 Assembly Language](https://wolchok.org/posts/how-to-read-arm64-assembly-language/)
@@ -21,4 +23,3 @@
 
 * [ARM8 64 bit architecture](https://quequero.org/2014/04/introduction-to-arm-architecture/)
 
-* [AT&T vs Intel syntax](https://www.cs.mcgill.ca/~cs573/winter2001/AttLinux_syntax.htm)
