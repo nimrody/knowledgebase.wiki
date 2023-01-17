@@ -66,6 +66,10 @@
 
 * [tensorflow workshop](https://github.com/amygdala/tensorflow-workshop/tree/master/workshop_sections)
 
+# TinyGrad - a simpler PyTorch
+
+* [tinygrad](https://github.com/geohot/tinygrad)
+
 
 ### Related
 
