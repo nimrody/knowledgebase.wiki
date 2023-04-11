@@ -1,5 +1,7 @@
 ### x86 architecture
 
+* [Hausboot - C++ bootloader](https://github.com/AgentD/hausboot)
+
 * [X86-64 debugging](http://nickdesaulniers.github.io/blog/2016/01/20/debugging-x86-64-assembly-with-lldb-and-dtrace/)
 
 * [Modern x86 Assembly Language Programming - book](https://www.amazon.com/Modern-X86-Assembly-Language-Programming/dp/1484240626/ref=sr_1_1?keywords=modern+x86&qid=1581228086&s=books&sr=1-1)
