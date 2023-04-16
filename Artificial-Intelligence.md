@@ -16,6 +16,9 @@
 
 * FastAI Deeplearning to stable diffusion https://news.ycombinator.com/item?id=35449831 (https://course.fast.ai/Lessons/part2.html)
 
+* [MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention](https://www.youtube.com/watch?v=ySEx_Bqxvvo)
+
+
 ### Learn
 
 * TinyML - https://news.ycombinator.com/item?id=35439326
