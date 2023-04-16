@@ -41,3 +41,5 @@
 * [TabbyML](https://github.com/TabbyML/tabby) - Self hosted alternative to github copilot
 
 * [Salesforce Codegen](https://github.com/salesforce/CodeGen)
+
+* [FauxPilot - copilot using salesforce codegen](https://github.com/fauxpilot/fauxpilot)
