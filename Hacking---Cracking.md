@@ -2,4 +2,4 @@
 
 * [tools](https://github.com/DidierStevens/DidierStevensSuite)
 
-* [Shellcode detector](https://blog.didierstevens.com/2014/09/29/update-xorsearch-with-shellcode-detector/)
+* [Shellcode detector](https://blog.didierstevens.com/2014/09/29/update-xorsearch-with-shellcode-detector/) and https://isc.sans.edu/diary/rss/29642
