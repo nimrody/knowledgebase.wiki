@@ -10,6 +10,7 @@
 
 * [What are Transformers](https://news.ycombinator.com/item?id=35576918)
 
+
 ### Courses
 
 * FastAI course https://course.fast.ai/
@@ -39,3 +40,4 @@
 
 * [TabbyML](https://github.com/TabbyML/tabby) - Self hosted alternative to github copilot
 
+* [Salesforce Codegen](https://github.com/salesforce/CodeGen)
