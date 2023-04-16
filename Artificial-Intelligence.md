@@ -1,3 +1,30 @@
 ### Artificial Intelligence / AI
 
 * [AlphaGo](http://deeplearningskysthelimit.blogspot.co.il/2016/04/part-2-alphago-under-magnifying-glass.html)
+
+### LLMs (Large Language Models)
+
+* Transformers https://www.youtube.com/watch?v=Nw_PJdmydZY
+
+* The illustrated Transformer https://jalammar.github.io/illustrated-transformer/
+
+* Facebook denoiser https://github.com/facebookresearch/denoiser
+
+### Courses
+
+* FastAI course https://course.fast.ai/
+
+* FastAI Deeplearning to stable diffusion https://news.ycombinator.com/item?id=35449831 (https://course.fast.ai/Lessons/part2.html)
+
+### Learn
+
+* TinyML - https://news.ycombinator.com/item?id=35439326
+
+
+
+### Tools
+
+* Marvin AI - for integrating AI into existing software https://www.askmarvin.ai/
+
+* [TabbyML](https://github.com/TabbyML/tabby) - Self hosted alternative to github copilot
+
