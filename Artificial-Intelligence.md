@@ -8,7 +8,7 @@
 
 * The illustrated Transformer https://jalammar.github.io/illustrated-transformer/
 
-* Facebook denoiser https://github.com/facebookresearch/denoiser
+* [What are Transformers](https://news.ycombinator.com/item?id=35576918)
 
 ### Courses
 
@@ -20,7 +20,15 @@
 
 * TinyML - https://news.ycombinator.com/item?id=35439326
 
+* [The decade of deep learning](https://news.ycombinator.com/item?id=35577636)
 
+* [Cheating is all you need](https://about.sourcegraph.com/blog/cheating-is-all-you-need) and https://news.ycombinator.com/item?id=35273406
+
+
+
+### Signal processing
+
+* Facebook denoiser https://github.com/facebookresearch/denoiser
 
 ### Tools
 
