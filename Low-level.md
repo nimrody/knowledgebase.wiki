@@ -1,6 +1,6 @@
 ### x86 architecture
 
-* [Hausboot - C++ bootloader](https://github.com/AgentD/hausboot)
+* [Hausboot - C++ bootloader](https://github.com/AgentD/hausboot) (and [How PC boots in HN](https://news.ycombinator.com/item?id=35229045))
 
 * [X86-64 debugging](http://nickdesaulniers.github.io/blog/2016/01/20/debugging-x86-64-assembly-with-lldb-and-dtrace/)
 
