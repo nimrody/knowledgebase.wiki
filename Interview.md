@@ -1,3 +1,10 @@
+### Interesting questions
+
+* [splitting strings into words](https://behdadesfahbod.medium.com/on-a-great-interview-question-aea168279942)
+
+
+### links
+
 * [Awesome scalability](https://github.com/binhnguyennus/awesome-scalability)
 
 * [Stanford CS9: Problem-Solving for the CS Technical Interview](https://web.stanford.edu/class/cs9/)
