@@ -1,3 +1,7 @@
+
+* [Cell biology video](https://twitter.com/slava__bobrov/status/1645391021692395523)
+
+
 * [Learn genetics](https://learn.genetics.utah.edu/)
 
 * [Bioinformatics course](https://github.com/ossu/bioinformatics)
