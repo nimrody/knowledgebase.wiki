@@ -1,6 +1,6 @@
 ### Interesting questions
 
-* [splitting strings into words](https://behdadesfahbod.medium.com/on-a-great-interview-question-aea168279942)
+* [splitting strings into words](https://behdadesfahbod.medium.com/on-a-great-interview-question-aea168279942) and [here](https://thenoisychannel.com/2011/08/08/retiring-a-great-interview-problem/)
 
 
 ### links
