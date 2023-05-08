@@ -6,3 +6,14 @@
 
 * [Genod - operating system framework](https://genode.org/index)
 
+
+* [Helios - ddvaults's microkernel](https://spacepub.space/w/wpKXfhqqr7FajEAf4B2Vc2)
+
+* [ZealOS - TempleOS modernized](https://github.com/Zeal-Operating-System/ZealOS)
+
+* Board.KolibriOS.org https://kolibrios.org/en/screen.htm
+
+* menuetOs https://www.menuetos.net/0983.png
+
+
+
