@@ -2,7 +2,28 @@
 
 * [AlphaGo](http://deeplearningskysthelimit.blogspot.co.il/2016/04/part-2-alphago-under-magnifying-glass.html)
 
+### Embeddings
+
+* [Customize your own embedding database](https://neuml.hashnode.dev/customize-your-own-embeddings-database)
+
+* [Hinton - semantic hashing](https://www.cs.toronto.edu/~hinton/absps/sh.pdf)
+
+* [Vector embedding](https://www.youtube.com/watch?v=gQddtTdmG_8)
+
+* [What is vector database](https://news.ycombinator.com/item?id=35826929)
+
+
+
 ### LLMs (Large Language Models)
+
+* [The Full Story of Large Language Models and RLHF](https://www.assemblyai.com/blog/the-full-story-of-large-language-models-and-rlhf/) and https://news.ycombinator.com/item?id=35803522
+
+* [OpenLLMaMA](https://news.ycombinator.com/item?id=35798888)
+
+
+
+
+* [Langchain + Chroma](https://blog.langchain.dev/langchain-chroma/)
 
 * Transformers https://www.youtube.com/watch?v=Nw_PJdmydZY
 
