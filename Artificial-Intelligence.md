@@ -34,7 +34,10 @@
 
 ### Courses
 
-* FastAI course https://course.fast.ai/
+* FastAI course https://course.fast.ai/ - Practical deep learning
+
+* Reinforcement learning - https://www.deepmind.com/learning-resources/reinforcement-learning-lecture-series-2021
+
 
 * FastAI Deeplearning to stable diffusion https://news.ycombinator.com/item?id=35449831 (https://course.fast.ai/Lessons/part2.html)
 
