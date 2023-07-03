@@ -1,3 +1,11 @@
+### Packaging java apps
+
+* Hermetic Java https://cr.openjdk.org/~jiangli/hermetic_java.pdf
+
+* Jib - https://github.com/GoogleContainerTools/jib - build containers without docker (for java)
+
+### Misc
+
 * [Java testing best practices](https://phauer.com/2019/modern-best-practices-testing-java/)
 
 * [Creating command line apps with picocli and graalVM](https://www.infoq.com/articles/java-native-cli-graalvm-picocli/)
