@@ -16,6 +16,14 @@
 
 ### LLMs (Large Language Models)
 
+* https://jaykmody.com/blog/gpt-from-scratch/
+
+* https://github.com/davidar/eigenGPT/tree/c
+
+* https://github.com/a1k0n/a1gpt
+
+
+
 * [The Full Story of Large Language Models and RLHF](https://www.assemblyai.com/blog/the-full-story-of-large-language-models-and-rlhf/) and https://news.ycombinator.com/item?id=35803522
 
 * [OpenLLMaMA](https://news.ycombinator.com/item?id=35798888)
