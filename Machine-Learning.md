@@ -3,6 +3,12 @@
 
 * [Checklist for debugging neural networks](https://towardsdatascience.com/checklist-for-debugging-neural-networks-d8b2a9434f21)
 
+### Reinforcement learning
+
+* http://www.incompleteideas.net/
+
+
+
 ### Books
 
 * [Foundations of data science](https://www.cs.cornell.edu/jeh/book.pdf)
