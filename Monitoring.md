@@ -14,3 +14,4 @@
 
 * [Hawkular open source monitoring](http://www.hawkular.org/)
 
+* Hyperdx for tracing - https://github.com/hyperdxio/hyperdx
