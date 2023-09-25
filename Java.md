@@ -1,3 +1,5 @@
+* [List of new java features from Java 9 to 21](https://advancedweb.hu/a-categorized-list-of-all-java-and-jvm-features-since-jdk-8-to-21/)
+
 ### Packaging java apps
 
 * Hermetic Java https://cr.openjdk.org/~jiangli/hermetic_java.pdf
