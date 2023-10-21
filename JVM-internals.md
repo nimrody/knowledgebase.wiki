@@ -1,0 +1,1 @@
+* [Explaining invokedynamic](https://alex-ber.medium.com/explaining-invokedynamic-introduction-part-i-1079de618512)
