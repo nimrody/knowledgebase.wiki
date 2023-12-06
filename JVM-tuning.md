@@ -1,3 +1,5 @@
+* Displaying traces and overview of tracing methods:  https://thume.ca/2023/12/02/tracing-methods/  (tracing / profiling)
+
 * [JVM Honest Profiler](https://github.com/jvm-profiling-tools/honest-profiler)
 
 * Production options:
