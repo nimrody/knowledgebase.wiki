@@ -1,5 +1,7 @@
 ## Rust
 
+* [100 exercises to learn rust](https://rust-exercises.com/)
+
 * [Practice Rust](https://practice.rs/)
 * [Learn Rust by building a small OS](https://news.ycombinator.com/item?id=30467572)
 
