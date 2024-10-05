@@ -1,3 +1,7 @@
+* [Making sense of acquire / release semantics](https://davekilian.com/acquire-release.html)
+* [Book - rust atomics and locks](https://marabos.nl/atomics/)
+
+
 ### Symmetric Multiprocessing
 
 * [Memory barriers and JVM concurrency](https://www.infoq.com/articles/memory_barriers_jvm_concurrency/)
