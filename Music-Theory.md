@@ -3,3 +3,5 @@
 * [Modes and music theory video series](https://www.youtube.com/playlist?list=PLTR7Cy9Sv285kV3pohsMtUg_O_50oDyoR)
 
 * [Music theory for Nerds](https://eev.ee/blog/2016/09/15/music-theory-for-nerds/)
+
+* [Fundamentals of music theory](https://www.audiolabs-erlangen.de/resources/MIR/FMP/C1/C1S1_SheetMusic.html)
